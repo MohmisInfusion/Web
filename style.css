@@ -55,7 +55,7 @@ a{text-decoration:none;color:inherit}
 .sermon-feature{background:var(--navy);color:#fff;border-radius:10px;padding:28px;box-shadow:var(--shadow)}
 .section-heading{margin-bottom:25px}.section-heading h2{font-family:"Playfair Display",serif;font-size:34px;line-height:1.1}.section-heading.light .eyebrow{color:var(--gold)}
 .section-heading.light h2{color:#fff}
-.sermon-body{display:grid;grid-template-columns:45% 1fr;gap:22px;align-items:center}
+.sermon-body{display:grid;grid-template-columns:minmax(0,0.8fr) minmax(0,1.2fr);gap:25px;align-items:start}
 .placeholder-image{background:linear-gradient(135deg,#18385e,#617083);min-height:245px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:11px;letter-spacing:2px;position:relative;border-radius:7px;overflow:hidden}
 .sermon-media{position:relative;margin:0;border-radius:7px;overflow:hidden;background:#061c3a;display:flex;align-items:center;justify-content:center}
 .sermon-poster-link{display:block;width:100%}
